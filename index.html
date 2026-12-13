@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#084 Functional Contact Form — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="12" width="56" height="40" rx="5" fill="#17604d"/><path d="M6 16 32 38 58 16" fill="none" stroke="#f4efe4" stroke-width="5"/><circle cx="50" cy="14" r="9" fill="#c49000"/><path d="M46 14h8M50 10v8" stroke="white" stroke-width="3"/></svg>
+<div><div class="tag">#084 · Intermediate · TOUSI Project</div><h1>Functional Contact Form</h1><div>Validated form, local inbox, honest simulated sending.</div></div>
+</header>
+<main>
+<section class="card"><h2>Send a message</h2>
+<p class="note"><strong>Simulated send:</strong> no real email is sent and nothing leaves this browser. A valid message is stored in localStorage and shown in the inbox.</p>
+<form id="form" novalidate>
+<label for="name">Your name *</label><input id="name" autocomplete="name" placeholder="e.g. Ayesha Khan"><div class="err" id="e-name"></div>
+<label for="email">Email *</label><input id="email" type="email" placeholder="you@example.com"><div class="err" id="e-email"></div>
+<label for="topic">Topic *</label><select id="topic"><option value="">Choose a topic…</option><option>General question</option><option>Project enquiry</option><option>Feedback</option><option>Support</option></select><div class="err" id="e-topic"></div>
+<label for="subject">Subject *</label><input id="subject" placeholder="Short subject (5–80 characters)"><div class="err" id="e-subject"></div>
+<label for="message">Message *</label><textarea id="message" placeholder="Write at least 20 characters…"></textarea><div class="err" id="e-message"></div>
+<div class="meta"><span id="count">0</span> / 1000 characters</div><br>
+<button type="submit" id="sendBtn">Simulate send &amp; save locally</button>
+<button type="button" class="alt" id="clearForm">Clear form</button>
+<p id="status" role="status"></p>
+</form></section>
+<section class="card"><h2>Local inbox <span class="pill" id="inboxCount">0</span></h2>
+<label for="search">Search inbox</label><input id="search" placeholder="Search name, subject or message">
+<label for="filter">Filter by topic</label><select id="filter"><option value="">All topics</option><option>General question</option><option>Project enquiry</option><option>Feedback</option><option>Support</option></select>
+<div id="inbox" style="margin-top:14px"></div>
+<button class="alt" id="exportBtn">Download inbox JSON</button>
+<button class="alt" id="clearInbox">Clear inbox</button>
+</section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
